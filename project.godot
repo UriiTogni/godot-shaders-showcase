@@ -1,7 +1,15 @@
 ; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
 config_version=5
 
 [application]
+
 config/name="Godot Shaders Showcase"
 config/description="Shaders y VFX para Godot 4 (Compatibility, funcionan en web)."
 run/main_scene="res://main.tscn"
@@ -9,10 +17,12 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://assets/slime.svg"
 
 [display]
+
 window/size/viewport_width=1280
 window/size/viewport_height=720
 window/stretch/mode="canvas_items"
 
 [rendering]
+
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
